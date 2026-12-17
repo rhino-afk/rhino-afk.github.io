@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Snowy mountains with a skier">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fb7e6"/>
+      <stop offset="1" stop-color="#d9ecfb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#sky)"/>
+  <circle cx="660" cy="80" r="38" fill="#fff6c9"/>
+  <polygon points="0,330 170,120 300,280 430,90 620,300 800,170 800,400 0,400" fill="#5b7393"/>
+  <polygon points="170,120 215,175 195,170 180,190 160,165 135,165" fill="#fff"/>
+  <polygon points="430,90 488,170 462,162 445,185 420,160 390,150" fill="#fff"/>
+  <polygon points="800,170 800,215 770,205 750,220 735,205" fill="#fff"/>
+  <path d="M0,360 C200,300 420,330 800,270 L800,400 L0,400 Z" fill="#ffffff"/>
+  <path d="M120,385 C260,350 330,345 470,330" stroke="#cfe0ef" stroke-width="5" fill="none" stroke-dasharray="14 10"/>
+  <g transform="translate(470,300) rotate(-12)">
+    <line x1="-28" y1="30" x2="30" y2="30" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-8" y="-8" width="16" height="24" rx="5" fill="#d62f2f"/>
+    <rect x="-6" y="14" width="5" height="16" fill="#263a59"/>
+    <rect x="2" y="14" width="5" height="16" fill="#263a59"/>
+    <circle cx="0" cy="-16" r="8" fill="#f2c9a0"/>
+    <path d="M-9,-19 a9,9 0 0 1 18,0 z" fill="#1d3557"/>
+    <line x1="-8" y1="0" x2="-24" y2="22" stroke="#555" stroke-width="2"/>
+    <line x1="8" y1="0" x2="22" y2="24" stroke="#555" stroke-width="2"/>
+  </g>
+</svg>
