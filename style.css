@@ -1,0 +1,132 @@
+/* Custom stylesheet for my from-scratch skiing page */
+
+body {
+  margin: 0;
+  background-color: #eaf4fb;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1d2b3a;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #0b3d6b;
+}
+
+a {
+  color: #c0392b;
+}
+
+a:hover {
+  color: #7d1f15;
+}
+
+/* Div 1: top banner */
+#banner {
+  position: relative;
+  background-color: #0b3d6b;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+#banner h1 {
+  color: #ffffff;
+  margin: 0 0 8px 0;
+}
+
+#banner nav a {
+  color: #ffe9a8;
+  margin: 0 10px;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Div 2 and 3: two columns side by side */
+#wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+#main-content {
+  flex: 3 1 560px;
+  background-color: #ffffff;
+  padding: 24px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+#sidebar {
+  flex: 1 1 260px;
+  background-color: #fdf6e3;
+  padding: 20px;
+  border-left: 6px solid #c0392b;
+  border-radius: 10px;
+  align-self: flex-start;
+  position: sticky;
+  top: 20px;
+}
+
+/* Div 4: footer */
+#footer {
+  text-align: center;
+  font-size: 14px;
+  color: #4a5a6a;
+  padding: 20px;
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.video-box {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin: 16px 0;
+}
+
+.video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+}
+
+.tableau-box {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+.highlight {
+  background-color: #ffe9a8;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.button-link {
+  display: inline-block;
+  background-color: #c0392b;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-weight: bold;
+}
+
+.button-link:hover {
+  background-color: #7d1f15;
+  color: #ffffff;
+}

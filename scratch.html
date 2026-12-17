@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why I Love Skiing</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+  <div id="banner">
+    <h1>Why I Love Skiing</h1>
+    <p>Cold mornings, first chair, and fresh Utah powder.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resume.html">Résumé</a>
+      <a href="app.html">Play Slalom Rush</a>
+      <a href="#resorts">Jump to the resort data</a>
+    </nav>
+  </div>
+
+  <div id="wrapper">
+
+    <div id="main-content">
+      <h2 id="top">The Greatest Snow on Earth</h2>
+      <img class="hero-img" src="images/mountain.svg" alt="Snowy mountains with a skier carving down the slope">
+
+      <p>
+        Skiing is my favorite way to spend a winter day. There is nothing like riding the lift up
+        before the crowds show up, looking out over the Wasatch, and then dropping into a run of
+        <span class="highlight">fresh powder</span>. Living in Utah means some of the best snow in
+        the world is less than an hour away.
+      </p>
+
+      <h2>My Perfect Ski Day</h2>
+      <ol>
+        <li>Wake up early and check the snow report</li>
+        <li>Pack the essentials:
+          <ul>
+            <li>Skis, boots and poles</li>
+            <li>Goggles and a helmet</li>
+            <li>Gloves, layers and a neck gaiter</li>
+            <li>Snacks for the lift line</li>
+          </ul>
+        </li>
+        <li>Get to the mountain for first chair</li>
+        <li>Lap the groomers to warm up</li>
+        <li>Find the powder stashes before lunch</li>
+        <li>Finish the day with hot chocolate in the lodge</li>
+      </ol>
+
+      <h2>Watch: Skiing at Its Best</h2>
+      <p>Warren Miller films are a big part of ski culture. Here is the trailer for <em>Warren Miller's 75</em>:</p>
+      <div class="video-box">
+        <iframe src="https://www.youtube.com/embed/kXwfbE2nrPc" title="Warren Miller's 75 Official Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
+      <h2 id="resorts">Comparing Ski Resorts</h2>
+      <p>
+        Picking a season pass is a big decision. This interactive Tableau dashboard compares ski
+        resorts across pass options. Hover, click and filter to explore it.
+      </p>
+      <div class="tableau-box">
+        <tableau-viz id="tableauViz"
+          src="https://public.tableau.com/views/SkiResortPassComparison/Dashboard1"
+          toolbar="bottom" hide-tabs>
+        </tableau-viz>
+      </div>
+      <p><small>Dashboard by Griz on Tableau Public.</small></p>
+
+      <p><a href="#top">Back to the top of the page</a></p>
+    </div>
+
+    <div id="sidebar">
+      <h3>Quick Facts</h3>
+      <ul>
+        <li><strong>Favorite resorts:</strong> Alta, Brighton and Jackson Hole</li>
+        <li><strong>Favorite terrain:</strong> Powder days and tree runs</li>
+        <li><strong>Best month:</strong> February</li>
+      </ul>
+
+      <h3>Try My Ski Game</h3>
+      <p>I worked with AI to build a slalom racing game. Dodge the trees, hit the gates and set a high score.</p>
+      <p><a class="button-link" href="app.html">Play Slalom Rush</a></p>
+
+      <h3>Back to My Site</h3>
+      <p><a href="index.html">Home page</a><br><a href="resume.html">My résumé</a></p>
+    </div>
+
+  </div>
+
+  <div id="footer">
+    <p>Made from scratch by Gabe Peck for IS 201 &middot; <a href="index.html">Return to my professional site</a></p>
+  </div>
+
+</body>
+</html>
